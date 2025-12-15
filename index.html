@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Registration Form</h2>
+
+    <form id="regForm">
+
+        <label>First Name</label>
+        <input type="text" id="fname">
+        <div id="fnameError"></div>
+
+        <label>Last Name</label>
+        <input type="text">
+
+        <label>Surname / Family Name</label>
+        <input type="text">
+
+        <label>Email</label>
+        <input type="text" id="email">
+        <div id="emailError"></div>
+
+        <label>Password</label>
+        <input type="password" id="password">
+        <div id="passError"></div>
+
+        <label>Confirm Password</label>
+        <input type="password" id="cpassword">
+        <div id="cpassError"></div>
+
+        <label>Gender</label>
+        <div class="gender-group">
+            <label class="gender-option">
+                <input type="radio" name="gender" value="Male">
+                <span>Male</span>
+            </label>
+
+            <label class="gender-option">
+                <input type="radio" name="gender" value="Female">
+                <span>Female</span>
+            </label>
+        </div>
+        <div id="genderError"></div>
+
+        <label>Country</label>
+        <select id="country">
+            <option value="">Select Country</option>
+            <option>Pakistan</option>
+            <option>India</option>
+            <option>Bangladesh</option>
+            <option>Sri Lanka</option>
+            <option>Nepal</option>
+            <option>China</option>
+            <option>Japan</option>
+            <option>South Korea</option>
+            <option>Malaysia</option>
+            <option>Indonesia</option>
+            <option>Saudi Arabia</option>
+            <option>UAE</option>
+            <option>Qatar</option>
+            <option>Turkey</option>
+            <option>UK</option>
+            <option>USA</option>
+            <option>Canada</option>
+            <option>Australia</option>
+            <option>Germany</option>
+            <option>France</option>
+        </select>
+        <div id="countryError"></div>
+
+        <label class="terms">
+            <input type="checkbox" id="terms">
+            <span>I agree to Terms & Conditions</span>
+        </label>
+        <div id="termsError"></div>
+
+        <button type="submit" id="submitBtn" disabled>Submit</button>
+    </form>
+
+    <div id="summary"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
